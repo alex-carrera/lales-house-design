@@ -1,4 +1,4 @@
-import {config} from './config.js?v=ac0b1a7f9983';
+import {config} from './config.js?v=9d31e76ca361';
 export class ProjectStore{
  client=null;session=null;channel=null;authSerial=0;
  async initialize(onSession,onRemote,onDenied=()=>{}){
